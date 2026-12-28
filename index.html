@@ -1,117 +1,103 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="sr-Latn">
 <head>
-    <meta charset="UTF-8">
-    <meta name="author" content="Lazar Jaćimović">
-    <title>Loznica</title>
-    <style>
-        * { box-sizing: border-box; }
-        body { margin: 0; background: #f5f3ef; color: #292b2a; font: 16px/1.65 Arial, sans-serif; }
-        a { color: #98472e; }
-        .masthead { width: 1060px; margin: 0 auto; padding: 28px 0 20px; display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 1px solid #cfc9bf; }
-        .logo { font-size: 42px; font-weight: 900; letter-spacing: -3px; line-height: 1; color: #253830; }
-        .subtitle { font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: #736b60; margin-top: 7px; }
-        .edition { font-size: 13px; color: #786d61; text-align: right; }
-        .navigation { width: 1060px; margin: auto; padding: 14px 0; display: flex; gap: 31px; }
-        .navigation a { text-decoration: none; color: #343934; font-size: 14px; font-weight: bold; }
-        .navigation a:hover { color: #98472e; text-decoration: underline; }
-        .cover { width: 1060px; height: 410px; position: relative; margin: 0 auto; overflow: hidden; background: #34483b; }
-        .cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
-        .cover:after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(14,25,21,.88), rgba(14,25,21,.46) 50%, transparent); }
-        .cover-text { position: absolute; left: 48px; bottom: 44px; width: 550px; color: white; z-index: 1; }
-        .tag { display: inline-block; background: #b76445; color: white; font-size: 11px; padding: 5px 12px; letter-spacing: 1.8px; text-transform: uppercase; font-weight: bold; }
-        .headline { font: bold 60px/1.05 Georgia, serif; letter-spacing: -1px; margin: 18px 0; }
-        .cover-text p { font-size: 17px; max-width: 440px; margin: 0; }
-        .layout { width: 1060px; margin: 42px auto 0; display: grid; grid-template-columns: 720px 290px; gap: 50px; }
-        .block { margin-bottom: 40px; }
-        .rubric { color: #a04c32; font-size: 11px; text-transform: uppercase; font-weight: bold; letter-spacing: 2px; border-bottom: 2px solid #b76445; padding-bottom: 9px; }
-        .heading { font: bold 30px/1.2 Georgia, serif; color: #253830; margin: 19px 0 12px; }
-        .block p { margin: 12px 0; }
-        .story { display: grid; grid-template-columns: 280px 1fr; gap: 24px; padding: 23px 0; border-bottom: 1px solid #d5d0c7; align-items: center; }
-        .story img { width: 280px; height: 190px; object-fit: cover; background: #d6d8cf; }
-        .story .heading { font-size: 25px; margin: 3px 0 9px; }
-        .story p { font-size: 15px; margin: 0; }
-        .aside { border-left: 1px solid #d5d0c7; padding-left: 25px; }
-        .aside-panel { background: #e7e9df; padding: 24px; margin-bottom: 24px; }
-        .aside-title { font: bold 23px Georgia, serif; color: #253830; margin-bottom: 12px; }
-        .fact { border-bottom: 1px solid #c9cec0; padding: 10px 0; font-size: 14px; }
-        .fact:last-child { border: 0; }
-        .fact span { display: block; color: #687367; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; }
-        .culture { padding: 24px 0; border-bottom: 1px solid #d5d0c7; }
-        .culture b { font-family: Georgia, serif; font-size: 20px; color: #253830; }
-        .culture p { margin: 4px 0 0; font-size: 15px; }
-        .nature { background: #253830; color: #fff; padding: 28px; }
-        .nature .heading { color: white; margin: 0 0 12px; }
-        .nature a { color: #ffd1ad; }
-        .credits { width: 1060px; margin: 5px auto 36px; font-size: 11px; color: #6e6962; border-top: 1px solid #d5d0c7; padding-top: 15px; }
-        .credits a { color: inherit; }
-        footer { background: #e6e1d7; border-top: 1px solid #cfc9bf; }
-        .footer-inner { width: 1060px; margin: auto; display: flex; justify-content: space-between; align-items: center; padding: 24px 0; font-size: 13px; }
-        .footer-inner b { color: #253830; }
-    </style>
+  <meta charset="utf-8">
+  <meta name="author" content="Lazar Jaćimović">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LoL vodič za početnike | Kako igrati League of Legends</title>
+  <meta name="description" content="Nauči kako da igraš League of Legends. Izaberi šampiona, pronađi svoju liniju i saznaj kako da zaradiš zlato, rušiš kule i stigneš do Nexusa.">
+  <meta name="keywords" content="LoL vodič za početnike, kako igrati League of Legends, Summoner’s Rift, uloge u LoL-u, LoL šampioni, farmovanje, Nexus">
+  <link rel="canonical" href="https://bajorrobert1024-ux.github.io/RobertBajorIT2026/index.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="sr_RS">
+  <meta property="og:site_name" content="LoL vodič">
+  <meta property="og:title" content="LoL vodič za početnike | Kako igrati League of Legends">
+  <meta property="og:description" content="Nauči kako da igraš League of Legends. Izaberi šampiona, pronađi svoju liniju i saznaj kako da zaradiš zlato, rušiš kule i stigneš do Nexusa.">
+  <meta property="og:url" content="https://bajorrobert1024-ux.github.io/RobertBajorIT2026/index.html">
+  <meta property="og:image" content="https://bajorrobert1024-ux.github.io/RobertBajorIT2026/slike/lol-vodic.jpg">
+  <meta property="og:image:alt" content="Garen, Lux i Ashe iz igre League of Legends">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LoL vodič za početnike | Kako igrati League of Legends">
+  <meta name="twitter:description" content="Nauči kako da igraš League of Legends. Izaberi šampiona, pronađi svoju liniju i saznaj kako da zaradiš zlato, rušiš kule i stigneš do Nexusa.">
+  <meta name="twitter:image" content="https://bajorrobert1024-ux.github.io/RobertBajorIT2026/slike/lol-vodic.jpg">
+  <link rel="icon" href="favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="znak.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <script src="vodic.js" defer></script>
 </head>
 <body>
-    <div class="masthead" id="vrh">
-        <div><div class="logo">loznica<span style="color:#b76445">.</span></div><div class="subtitle">Mali vodič kroz Jadar</div></div>
-        <div class="edition">Zapadna Srbija<br>Grad, ljudi i predeli</div>
+  <a class="skip" href="#sadrzaj">Pređi na sadržaj</a>
+  <header>
+    <nav aria-label="Glavni meni">
+      <a class="brand" href="index.html"><img src="znak.svg" alt="" width="36" height="36"> LoL vodič</a>
+      <ul>
+        <li><a href="index.html" aria-current="page">Kako se igra</a></li>
+        <li><a href="index2.html">Šampioni</a></li>
+        <li><a href="index3.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="sadrzaj">
+    <div class="intro">
+      <p class="eyebrow">League of Legends</p>
+      <h1>LoL vodič <em>za početnike</em></h1>
+      <p>Izaberi šampiona i nauči kako da odigraš prvu partiju na mapi Summoner’s Rift.</p>
     </div>
-    <div class="navigation">
-        <a href="#grad">Grad</a>
-        <a href="#izleti">Izleti</a>
-        <a href="#tradicija">Tradicija</a>
-        <a href="#predeli">Predeli</a>
+    <div class="lineup" aria-label="Izbor šampiona" role="group">
+      <a class="champ" data-champ="Garen" href="index2.html#garen">
+        <img src="slike/garen.webp" width="584" height="880" alt="Garen u plavom oklopu sa mačem ispred zastava Demacije">
+        <span class="champname"><small>Gornja linija</small><strong>Garen</strong></span>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
+      </a>
+      <a class="champ" data-champ="Lux" href="index2.html#lux">
+        <img src="slike/lux.webp" width="584" height="880" alt="Lux stvara svetlosnu magiju na dlanu">
+        <span class="champname"><small>Srednja linija</small><strong>Lux</strong></span>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
+      </a>
+      <a class="champ" data-champ="Ashe" href="index2.html#ashe">
+        <img src="slike/ashe.webp" width="584" height="880" alt="Ashe sa ledenim lukom i plavom kapuljačom na snegu">
+        <span class="champname"><small>Donja linija</small><strong>Ashe</strong></span>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
+      </a>
     </div>
-    <div class="cover">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/5/54/Loznicapanoramaf.jpg">
-        <div class="cover-text">
-            <span class="tag">Putopis / Podrinje</span>
-            <div class="headline">Na zapadu Srbije,<br>u srcu Jadra.</div>
-            <p>Priča o gradu, njegovoj okolini i mestima koja vredi upoznati.</p>
-        </div>
-    </div>
-    <div class="layout">
-        <div>
-            <div class="block" id="grad">
-                <div class="rubric">O gradu</div>
-                <div class="heading">Između reke i planine</div>
-                <p>Loznica je grad u zapadnoj Srbiji, u Mačvanskom okrugu, nedaleko od reke Drine. Predstavlja važno središte Jadra, a njen položaj povezuje gradski život sa prirodom Podrinja.</p>
-                <p>U gradu se mogu obići parkovi i kulturne ustanove, dok se izvan njega nalaze sela, banje i šumoviti predeli. Ovaj vodič predstavlja nekoliko mesta koja čine ovaj kraj prepoznatljivim.</p>
-            </div>
-            <div class="block" id="izleti">
-                <div class="rubric">Ideje za obilazak</div>
-                <div class="story">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/c/cc/Vukova_House_in_Tr%C5%A1i%C4%87.jpg">
-                    <div><div class="heading">Jedan dan u Tršiću</div><p>Rodno mesto Vuka Stefanovića Karadžića čuva uspomenu na reformatora srpskog jezika. U etnografskom kompleksu može se upoznati izgled tradicionalnih kuća i život nekadašnjeg sela.</p></div>
-                </div>
-                <div class="story">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/9/97/KUR_salon.JPG">
-                    <div><div class="heading">Šetnja kroz Banju Koviljaču</div><p>U podnožju Gučeva nalazi se poznato banjsko mesto. Park, istorijske vile i Kur-salon daju mu poseban izgled i predstavljaju zanimljive tačke za obilazak.</p></div>
-                </div>
-            </div>
-            <div class="block nature" id="predeli">
-                <div class="heading">Vreme provedeno u prirodi</div>
-                <p>Obale Drine i šume Gučeva pogodne su za izlete i šetnje. Sa planine se pruža pogled prema Loznici, Banji Koviljači i dolini Drine.</p>
-                <p>Dodatne informacije: <a href="https://loznica.rs/">ovde</a>.</p>
-            </div>
-        </div>
-        <div class="aside">
-            <div class="aside-panel">
-                <div class="aside-title">Na prvi pogled</div>
-                <div class="fact"><span>Država</span>Srbija</div>
-                <div class="fact"><span>Okrug</span>Mačvanski</div>
-                <div class="fact"><span>Oblast</span>Jadar i Podrinje</div>
-                <div class="fact"><span>Reke</span>Drina i Štira</div>
-                <div class="fact"><span>Planina</span>Gučevo</div>
-            </div>
-            <div id="tradicija">
-                <div class="rubric">Kultura i tradicija</div>
-                <div class="culture"><b>Vukov sabor</b><p>Manifestacija posvećena Vuku Karadžiću, jeziku i narodnoj kulturi.</p></div>
-                <div class="culture"><b>Muzej Jadra</b><p>Mesto na kojem se čuva kulturno i istorijsko nasleđe ovog područja.</p></div>
-                <div class="culture"><b>Manastir Tronoša</b><p>Istorijski manastir u okolini Tršića i deo duhovne tradicije Jadra.</p></div>
-            </div>
-        </div>
-    </div>
-    <div class="credits">Fotografije: <a href="https://commons.wikimedia.org/wiki/File:Loznicapanoramaf.jpg">sasha.stojanovic (javno dobro)</a>; <a href="https://commons.wikimedia.org/wiki/File:Vukova_House_in_Tr%C5%A1i%C4%87.jpg">Isidora Mladenović</a> – <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:KUR_salon.JPG">Rasevic</a> – <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Fotografije su vizuelno isečene CSS-om radi prikaza.</div>
-    <footer><div class="footer-inner"><b>© 2026 Lazar Jaćimović IT11/24</b><span>Veb komunikacije / Optimizacija veb sajtova</span><a href="#vrh">Na vrh ↑</a></div></footer>
+    <section id="partija" class="guide">
+      <p class="eyebrow">Summoner’s Rift</p>
+      <h2>Kako se igra League of Legends?</h2>
+      <p>Dva tima sa po pet igrača kreću iz suprotnih baza. Tvoj tim pobeđuje kada sruši protivnički Nexus, veliki kristal u središtu baze. Do njega vode tri linije koje čuvaju kule.</p>
+      <ol class="steps">
+        <li><h3>Prati prvi talas</h3><p>Sačekaj svoje minione, male jedinice koje same idu ka protivničkoj bazi. Pusti ih da uđu u domet kule pre tebe.</p></li>
+        <li><h3>Zadaj poslednji udarac</h3><p>Sačekaj da protivničkom minionu ostane malo zdravlja. Ako ga dokrajčiš, dobijaš zlato za predmete. To je osnova farmovanja.</p></li>
+        <li><h3>Vrati se u bazu</h3><p>Kad protivnik mora da se povuče, pošalji svoj talas pod njegovu kulu. Na bezbednom mestu pritisni <kbd>B</kbd>, pa u bazi kupi preporučeni predmet.</p></li>
+      </ol>
+    </section>
+    <section class="roles">
+      <h2>Koju ulogu da izabereš?</h2>
+      <details open><summary>Gornja linija · Top</summary><p>Ako voliš duele, počni ovde. Drži minione bliže svojoj kuli da bi imao dovoljno prostora za povlačenje.</p></details>
+      <details><summary>Džungla · Jungle</summary><p>Kreći se između kampova čudovišta. Pre nego što pritekneš u pomoć, pogledaj gde su saigrači i da li imaju dovoljno zdravlja za borbu.</p></details>
+      <details><summary>Srednja linija · Mid</summary><p>Pošto reka prilazi sa obe strane, postavi totem za pregled terena na jedan prilaz. Kada protivnik nestane, upozori tim signalom na mapi.</p></details>
+      <details><summary>Donja linija · ADC</summary><p>Kao strelac, vežbaj poslednji udarac i napadaj sa distance. U timskoj borbi biraj najbližu metu koju možeš bezbedno da pogodiš.</p></details>
+      <details><summary>Podrška · Support</summary><p>Štiti strelca na donjoj liniji i osvetli prilaze totemima. Ako primetiš opasnost, upozori saigrača pre nego što se upusti u borbu.</p></details>
+    </section>
+    <section class="finish">
+      <h2>Od prve kule do Nexusa</h2>
+      <p>Posle dobijene borbe pogledaj gde su vaši minioni. Ako je talas već kod kule, rušite je zajedno. Kada otvorite jednu liniju, srušite inhibitor, dve kule ispred Nexusa i na kraju sam Nexus.</p>
+      <a class="more" href="https://www.leagueoflegends.com/en-us/how-to-play/">Zvanični vodič za igru <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+    </section>
+  </main>
+  <section class="share">
+    <h2>Podeli vodič sa ekipom</h2>
+    <div class="actions"><a id="facebook" target="_blank" rel="noopener noreferrer">Podeli na Facebooku</a><a id="twitter" target="_blank" rel="noopener noreferrer">Podeli na X-u</a></div>
+    <p id="shareinfo" role="status"></p>
+  </section>
+  <footer>
+    <p>© 2026 Lazar Jaćimović <span>·</span> IT11/24</p>
+    <p>Nezavisni studentski vodič za League of Legends. Riot Games ne sponzoriše ovaj projekat.</p>
+  </footer>
 </body>
 </html>
+

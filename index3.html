@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+  <meta charset="utf-8">
+  <meta name="author" content="Lazar Jaćimović">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt | Pošalji pitanje o igri League of Legends</title>
+  <meta name="description" content="Pripremi pitanje o LoL vodiču, napiši kog šampiona igraš i opiši situaciju iz partije. Otvori nacrt u aplikaciji za e-poštu ili ga sačuvaj na uređaju.">
+  <meta name="keywords" content="LoL vodič, kontakt, pitanja o igri League of Legends">
+  <link rel="canonical" href="https://bajorrobert1024-ux.github.io/RobertBajorIT2026/index3.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="sr_RS">
+  <meta property="og:site_name" content="LoL vodič">
+  <meta property="og:title" content="Kontakt | Pošalji pitanje o igri League of Legends">
+  <meta property="og:description" content="Pripremi pitanje o LoL vodiču, napiši kog šampiona igraš i opiši situaciju iz partije. Otvori nacrt u aplikaciji za e-poštu ili ga sačuvaj na uređaju.">
+  <meta property="og:url" content="https://bajorrobert1024-ux.github.io/RobertBajorIT2026/index3.html">
+  <meta property="og:image" content="https://bajorrobert1024-ux.github.io/RobertBajorIT2026/slike/lol-vodic.jpg">
+  <meta property="og:image:alt" content="Garen, Lux i Ashe iz igre League of Legends">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kontakt | Pošalji pitanje o igri League of Legends">
+  <meta name="twitter:description" content="Pripremi pitanje o LoL vodiču, napiši kog šampiona igraš i opiši situaciju iz partije. Otvori nacrt u aplikaciji za e-poštu ili ga sačuvaj na uređaju.">
+  <meta name="twitter:image" content="https://bajorrobert1024-ux.github.io/RobertBajorIT2026/slike/lol-vodic.jpg">
+  <link rel="icon" href="favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="znak.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <script src="vodic.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#sadrzaj">Pređi na sadržaj</a>
+  <header>
+    <nav aria-label="Glavni meni">
+      <a class="brand" href="index.html"><img src="znak.svg" alt="" width="36" height="36"> LoL vodič</a>
+      <ul>
+        <li><a href="index.html">Kako se igra</a></li>
+        <li><a href="index2.html">Šampioni</a></li>
+        <li><a href="index3.html" aria-current="page">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="sadrzaj">
+    <div class="intro">
+      <p class="eyebrow">Kontakt</p>
+      <h1>Pitaj o <em>igri</em></h1>
+      <p>Opiši situaciju iz partije i pripremi pitanje za autora vodiča.</p>
+    </div>
+    <form id="pitanje">
+      <label for="ime">Ime ili nadimak</label><input id="ime" name="ime" maxlength="60" autocomplete="nickname" required>
+      <label for="email">Adresa za odgovor</label><input id="email" name="email" type="email" maxlength="120" autocomplete="email" required>
+      <label for="tema">Tema pitanja</label>
+      <select id="tema" name="tema"><option>Prva partija</option><option>Izbor šampiona</option><option>Uloge u timu</option><option>Nešto drugo</option></select>
+      <label for="opis">Pitanje</label><textarea id="opis" name="opis" rows="5" required maxlength="800" placeholder="Na primer, kada da se vratim u bazu ako igram kao Ashe?"></textarea>
+      <p class="hint">Nacrt ostaje na tvom uređaju. U aplikaciji za e-poštu unesi adresu primaoca i pošalji poruku.</p>
+      <div class="actions"><button type="submit">Otvori e-poštu</button><button type="submit" value="save">Sačuvaj nacrt</button></div>
+      <p role="status" id="info"></p>
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2026 Lazar Jaćimović <span>·</span> IT11/24</p>
+    <p>Nezavisni studentski vodič za League of Legends. Riot Games ne sponzoriše ovaj projekat.</p>
+  </footer>
+</body>
+</html>
+
